@@ -1,0 +1,3 @@
+# El rastreo está permitido. Agregar la directiva Sitemap con la URL HTTPS definitiva cuando el dominio esté configurado.
+User-agent: *
+Allow: /

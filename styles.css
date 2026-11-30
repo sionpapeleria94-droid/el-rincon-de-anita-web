@@ -1,0 +1,1216 @@
+
+/* =====================================
+   CONFIGURACION GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F0E5;
+    color: #3D3528;
+}
+
+section {
+    scroll-margin-top: 30px;
+}
+
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.encabezado {
+    background-color: #344B32;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #F5E6C8;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #F5E6C8;
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 1000;
+    top: -60px;
+    left: 12px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    background-color: #344B32;
+    color: #FFFCF5;
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+
+/* =====================================
+   PORTADA
+===================================== */
+
+.hero {
+    min-height: 400px;
+    background-color: #E6D7BA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-contenido {
+    max-width: 800px;
+}
+
+.hero-etiqueta {
+    color: #8A522F;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    color: #344B32;
+    margin: 22px 0;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #8A522F;
+    color: white;
+    padding: 16px 32px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #754629;
+}
+
+
+/* =====================================
+   ELEMENTOS COMPARTIDOS
+===================================== */
+
+.subtitulo {
+    color: #8A522F;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.linea-decorativa {
+    width: 75px;
+    height: 4px;
+    background-color: #D6A65D;
+    margin: 20px auto;
+}
+
+
+/* =====================================
+   NOSOTROS
+===================================== */
+
+.nosotros {
+    padding: 100px 6%;
+    background-color: #F5F0E5;
+}
+
+.nosotros-contenedor {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.nosotros-imagen {
+    flex: 1;
+    position: relative;
+}
+
+.nosotros-imagen img {
+    display: block;
+    width: 100%;
+    height: 530px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(52, 75, 50, 0.18);
+}
+
+.imagen-etiqueta {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: #344B32;
+    color: #F5E6C8;
+    padding: 13px 20px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nosotros-texto {
+    flex: 1;
+}
+
+.nosotros-texto h1,
+.nosotros-texto h2 {
+    color: #344B32;
+    font-size: 38px;
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.nosotros-texto > p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+    color: #62594B;
+}
+
+.frase-final {
+    color: #A66A3F;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+.valores {
+    display: flex;
+    gap: 40px;
+    margin-top: 35px;
+}
+
+.valor {
+    text-align: center;
+}
+
+.valor span {
+    display: block;
+    color: #A66A3F;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.valor p {
+    color: #344B32;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   DESAYUNOS
+===================================== */
+
+.desayunos {
+    background-color: #EDE3D0;
+    padding: 90px 6%;
+}
+
+.desayunos-encabezado {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.desayunos-encabezado h2 {
+    color: #344B32;
+    font-size: 42px;
+    margin-top: 15px;
+}
+
+.desayunos-encabezado > p {
+    font-size: 18px;
+    color: #62594B;
+    line-height: 1.7;
+}
+
+.desayunos-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.desayuno-card {
+    background-color: #FFFCF5;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(52, 75, 50, 0.10);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.desayuno-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(52, 75, 50, 0.18);
+}
+
+.desayuno-foto {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background-color: #D8C6A8;
+}
+
+.desayuno-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.desayuno-card:hover .desayuno-foto img {
+    transform: scale(1.06);
+}
+
+.desayuno-info {
+    padding: 25px 20px 28px;
+    text-align: center;
+}
+
+.desayuno-numero {
+    color: #8A522F;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.desayuno-info h3 {
+    color: #344B32;
+    font-size: 21px;
+    margin: 12px 0;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.desayuno-info p {
+    color: #62594B;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100px;
+    margin-bottom: 18px;
+}
+
+.precio {
+    color: #A66A3F;
+    font-size: 27px;
+    font-weight: bold;
+    margin: 15px 0 22px;
+    background-color: #F5E6C8;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+
+/* =====================================
+   BOTONES DE PEDIDO
+===================================== */
+
+.boton-pedido {
+    display: block;
+    background-color: #344B32;
+    color: white;
+    text-decoration: none;
+    padding: 14px 10px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton-pedido:hover {
+    background-color: #8A522F;
+}
+
+
+/* =====================================
+   ALMUERZOS EJECUTIVOS
+===================================== */
+
+.almuerzos {
+    background-color: #F5F0E5;
+    padding: 100px 6%;
+}
+
+.almuerzos-encabezado {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 55px;
+}
+
+.almuerzos-encabezado h2 {
+    color: #344B32;
+    font-size: 42px;
+    margin-top: 15px;
+}
+
+.almuerzos-encabezado > p {
+    color: #62594B;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* TARJETAS */
+
+.almuerzos-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.almuerzo-card {
+    background-color: #FFFCF5;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(52, 75, 50, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.almuerzo-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px rgba(52, 75, 50, 0.20);
+}
+
+
+/* FOTOGRAFIAS */
+
+.almuerzo-foto {
+    width: 100%;
+    height: 245px;
+    overflow: hidden;
+    background-color: #D8C6A8;
+}
+
+.almuerzo-foto img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.almuerzo-card:hover .almuerzo-foto img {
+    transform: scale(1.07);
+}
+
+
+/* INFORMACION */
+
+.almuerzo-info {
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.almuerzo-numero {
+    color: #8A522F;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.almuerzo-info h3 {
+    color: #344B32;
+    font-size: 21px;
+    margin: 13px 0;
+}
+
+.almuerzo-info p {
+    color: #62594B;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 105px;
+    margin-bottom: 20px;
+}
+
+
+/* PRECIOS */
+
+.precios-almuerzo {
+    max-width: 1000px;
+    margin: 65px auto 35px;
+    padding: 30px;
+    background-color: #EDE3D0;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.precio-tipo {
+    text-align: center;
+}
+
+.precio-tipo span {
+    display: block;
+    color: #62594B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.precio-tipo strong {
+    display: block;
+    color: #344B32;
+    font-size: 36px;
+}
+
+.precio-tipo:last-child strong {
+    color: #A66A3F;
+}
+
+.separador-precios {
+    width: 2px;
+    height: 65px;
+    background-color: #D6A65D;
+}
+
+
+/* LLAMADO A LA ACCION */
+
+.almuerzos-pedido {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.almuerzos-pedido p {
+    color: #344B32;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.boton-almuerzo {
+    display: inline-block;
+    background-color: #344B32;
+    color: white;
+    text-decoration: none;
+    padding: 17px 35px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton-almuerzo:hover {
+    background-color: #8A522F;
+}
+
+
+/* =====================================
+   CONTACTO
+===================================== */
+
+.contacto {
+    text-align: center;
+    background-color: #E6D7BA;
+    padding: 65px 20px;
+}
+
+.contacto h2 {
+    color: #344B32;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contacto p {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+
+/* =====================================
+   PIE DE PAGINA
+===================================== */
+
+.footer {
+    background-color: #344B32;
+    color: #F5E6C8;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   TABLETAS
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .desayunos-grid,
+    .almuerzos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nosotros-contenedor {
+        gap: 35px;
+    }
+
+.nosotros-texto h1,
+.nosotros-texto h2 {
+        font-size: 31px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 650px) {
+
+    .encabezado {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .nosotros {
+        padding: 60px 20px;
+    }
+
+    .nosotros-contenedor {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .nosotros-imagen img {
+        height: 380px;
+    }
+
+    .nosotros-texto h1,
+    .nosotros-texto h2 {
+        font-size: 29px;
+    }
+
+    .nosotros-texto > p {
+        font-size: 16px;
+    }
+
+    .valores {
+        justify-content: space-around;
+        gap: 15px;
+    }
+
+    .desayunos,
+    .almuerzos {
+        padding: 65px 18px;
+    }
+
+    .desayunos-encabezado h2,
+    .almuerzos-encabezado h2 {
+        font-size: 32px;
+    }
+
+    .desayunos-grid,
+    .almuerzos-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .desayuno-foto {
+        height: 260px;
+    }
+
+    .almuerzo-foto {
+        height: 280px;
+    }
+
+    .desayuno-info h3,
+    .desayuno-info p,
+    .almuerzo-info p {
+        min-height: auto;
+    }
+
+    .precios-almuerzo {
+        flex-direction: column;
+        padding: 30px 15px;
+        gap: 25px;
+    }
+
+    .separador-precios {
+        width: 80%;
+        height: 2px;
+    }
+
+    .precio-tipo strong {
+        font-size: 32px;
+    }
+
+}
+
+/* =====================================
+   PRIORIDAD COMERCIAL: ALMUERZOS
+===================================== */
+
+.hero {
+    background: linear-gradient(135deg, #EDE3D0 0%, #E6D7BA 100%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+}
+
+.menu a:focus-visible,
+.hero .boton:focus-visible,
+.boton-pedido:focus-visible,
+.boton-almuerzo:focus-visible {
+    outline: 3px solid #D6A65D;
+    outline-offset: 4px;
+}
+
+.almuerzos {
+    background-color: #EDE3D0;
+}
+
+.almuerzos-encabezado h2 {
+    font-size: clamp(36px, 4.5vw, 48px);
+}
+
+.almuerzos-grid {
+    align-items: stretch;
+}
+
+.almuerzo-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(166, 106, 63, 0.18);
+    box-shadow: 0 10px 28px rgba(52, 75, 50, 0.14);
+}
+
+.almuerzo-foto {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    background-color: #D8C6A8;
+}
+
+.almuerzo-foto img {
+    object-fit: cover;
+}
+
+.almuerzo-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 26px 22px 24px;
+}
+
+.almuerzo-info h3 {
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.almuerzo-info p {
+    flex: 1;
+}
+
+.almuerzo-info .boton-pedido {
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 12px;
+    font-size: 15px;
+}
+
+.precios-almuerzo {
+    border: 1px solid rgba(214, 166, 93, 0.55);
+    background-color: #344B32;
+    box-shadow: 0 12px 30px rgba(52, 75, 50, 0.18);
+}
+
+.precio-tipo span {
+    color: #F5E6C8;
+    font-size: 13px;
+}
+
+.precio-tipo strong,
+.precio-tipo:last-child strong {
+    color: #F5E6C8;
+    font-size: clamp(38px, 4vw, 48px);
+}
+
+.separador-precios {
+    background-color: #D6A65D;
+}
+
+.boton-almuerzo {
+    min-height: 54px;
+    padding: 17px 36px;
+    font-size: 16px;
+    box-shadow: 0 6px 16px rgba(52, 75, 50, 0.18);
+}
+
+@media (max-width: 650px) {
+    .almuerzo-foto {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .almuerzo-info h3 {
+        min-height: auto;
+    }
+
+    .precios-almuerzo {
+        gap: 22px;
+        padding: 30px 18px;
+    }
+
+    .precio-tipo strong,
+    .precio-tipo:last-child strong {
+        font-size: 38px;
+    }
+
+    .boton-almuerzo {
+        width: 100%;
+        max-width: 360px;
+    }
+}
+
+/* =====================================
+   UBICACIÓN Y CONTACTO
+===================================== */
+
+.contacto {
+    padding: 88px 6%;
+    background-color: #F5F0E5;
+}
+
+.contacto-contenedor {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.contacto-encabezado {
+    max-width: 720px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.contacto-encabezado h2 {
+    margin: 12px 0;
+    color: #344B32;
+    font-size: clamp(32px, 4vw, 42px);
+}
+
+.contacto-encabezado p {
+    color: #62594B;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.contacto-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+.contacto-detalles {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contacto-panel {
+    padding: 24px;
+    border: 1px solid rgba(166, 106, 63, 0.2);
+    border-radius: 12px;
+    background-color: #FFFCF5;
+    box-shadow: 0 8px 22px rgba(52, 75, 50, 0.08);
+}
+
+.contacto-panel h3 {
+    margin-bottom: 14px;
+    color: #344B32;
+    font-size: 21px;
+}
+
+.contacto-panel address,
+.contacto-telefono {
+    color: #62594B;
+    font-size: 16px;
+    font-style: normal;
+    line-height: 1.75;
+}
+
+.contacto-telefono {
+    margin-top: 12px;
+}
+
+.horario-fila {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 18px;
+    padding: 4px 0 16px;
+    color: #62594B;
+    line-height: 1.6;
+}
+
+.horario-fila strong {
+    color: #344B32;
+}
+
+.horario-domingo {
+    padding: 14px 16px;
+    border-left: 4px solid #A66A3F;
+    border-radius: 0 8px 8px 0;
+    background-color: #F5E6C8;
+}
+
+.estado-cerrado {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: #754629;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.horario-domingo p {
+    color: #3D3528;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.boton-contacto-whatsapp,
+.boton-como-llegar {
+    display: flex;
+    min-height: 52px;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 20px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.25s, transform 0.25s;
+}
+
+.boton-contacto-whatsapp {
+    background-color: #344B32;
+    color: #FFFCF5;
+}
+
+.boton-contacto-whatsapp:hover {
+    background-color: #8A522F;
+    transform: translateY(-2px);
+}
+
+.contacto-mapa {
+    display: flex;
+    min-height: 100%;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba(166, 106, 63, 0.2);
+    border-radius: 12px;
+    background-color: #FFFCF5;
+    box-shadow: 0 8px 22px rgba(52, 75, 50, 0.1);
+}
+
+.contacto-mapa iframe {
+    display: block;
+    width: 100%;
+    min-height: 390px;
+    flex: 1;
+    border: 0;
+}
+
+.boton-como-llegar {
+    margin: 14px;
+    background-color: #8A522F;
+    color: #fff;
+}
+
+.boton-como-llegar:hover {
+    background-color: #754629;
+    transform: translateY(-2px);
+}
+
+.boton-contacto-whatsapp:focus-visible,
+.boton-como-llegar:focus-visible {
+    outline: 3px solid #D6A65D;
+    outline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+    .contacto {
+        padding: 68px 5%;
+    }
+
+    .contacto-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .contacto-mapa iframe {
+        min-height: 340px;
+        flex: initial;
+    }
+}
+
+@media (max-width: 480px) {
+    .contacto-panel {
+        padding: 20px 18px;
+    }
+
+    .horario-fila {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .contacto-mapa iframe {
+        min-height: 290px;
+    }
+
+    .boton-contacto-whatsapp,
+    .boton-como-llegar {
+        width: 100%;
+    }
+
+    .boton-como-llegar {
+        width: auto;
+        margin: 12px;
+    }
+}
+
+/* =====================================
+   PORTADA FOTOGRÁFICA
+===================================== */
+
+.hero {
+    display: block;
+    min-height: 0;
+    padding: 0;
+    background-color: #EDE3D0;
+}
+
+.hero-imagen-contenedor {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    line-height: 0;
+}
+
+.hero-imagen {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.hero-whatsapp {
+    position: absolute;
+    left: 3.3%;
+    bottom: 8.7%;
+    width: 40%;
+    height: 12.5%;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+.hero-whatsapp:hover {
+    background-color: rgba(255, 252, 245, 0.12);
+}
+
+.hero-whatsapp:focus-visible {
+    outline: 3px solid #D6A65D;
+    outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+    .hero-imagen-contenedor {
+        max-width: 100%;
+    }
+
+    .hero-whatsapp {
+        left: 3%;
+        bottom: 0;
+        width: 41%;
+        height: 44px;
+        min-height: 44px;
+    }
+}
+
+/* =====================================
+   AJUSTES DE USABILIDAD MÓVIL
+===================================== */
+
+@media (max-width: 650px) {
+    .encabezado {
+        align-items: stretch;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .menu {
+        width: 100%;
+        min-width: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 6px;
+    }
+
+    .menu a {
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 7px;
+    }
+
+    .nosotros-contenedor {
+        width: 100%;
+        min-width: 0;
+        align-items: stretch;
+    }
+
+    .nosotros-imagen,
+    .nosotros-texto {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .valores {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .valor {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .desayunos,
+    .almuerzos,
+    .contacto,
+    .desayunos-encabezado,
+    .almuerzos-encabezado,
+    .contacto-encabezado,
+    .desayunos-grid,
+    .almuerzos-grid,
+    .contacto-contenedor,
+    .contacto-grid,
+    .contacto-detalles,
+    .contacto-mapa {
+        min-width: 0;
+    }
+
+    .desayunos-grid,
+    .almuerzos-grid {
+        width: 100%;
+    }
+
+    .desayuno-card,
+    .almuerzo-card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .boton-pedido,
+    .boton-almuerzo,
+    .boton-contacto-whatsapp,
+    .boton-como-llegar {
+        min-height: 48px;
+    }
+}
